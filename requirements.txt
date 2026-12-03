@@ -1,0 +1,1 @@
+# No third-party runtime dependencies required; scripts/update_profile.py uses Python 3.9+ stdlib.

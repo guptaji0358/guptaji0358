@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Technology Stack: C++ and Qt 6, Python and PySide6, Windows Native, Tooling and AI">
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131924" />
+      <stop offset="100%" stop-color="#0E131C" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Systems & Desktop -->
+  <g transform="translate(0, 8)">
+    <rect width="282" height="194" rx="10" fill="url(#card-bg)" stroke="#242E42" stroke-width="1" />
+    <rect x="20" y="20" width="32" height="3" rx="1.5" fill="#58A6FF" />
+    <text x="20" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#F0F6FC">Systems &amp; Desktop</text>
+    <text x="20" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#9CA3AF">C++17 · C</text>
+    <text x="20" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#9CA3AF">Qt 6 · Qt Quick / QML</text>
+    <text x="20" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#9CA3AF">Win32 · DirectComposition</text>
+    <text x="20" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#9CA3AF">CMake · GLSL</text>
+    <text x="20" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6E7681">Native GPU-rendered Windows UI</text>
+  </g>
+
+  <!-- Card 2: Python & GUI -->
+  <g transform="translate(306, 8)">
+    <rect width="282" height="194" rx="10" fill="url(#card-bg)" stroke="#242E42" stroke-width="1" />
+    <rect x="20" y="20" width="32" height="3" rx="1.5" fill="#7C5CFF" />
+    <text x="20" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#F0F6FC">Python &amp; Applications</text>
+    <text x="20" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#9CA3AF">Python 3.9+</text>
+    <text x="20" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#9CA3AF">PySide6 · Tkinter</text>
+    <text x="20" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#9CA3AF">Pillow · SQLite</text>
+    <text x="20" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#9CA3AF">CLI &amp; Automation</text>
+    <text x="20" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6E7681">Utilities, search, and desktop tools</text>
+  </g>
+
+  <!-- Card 3: AI & Speech -->
+  <g transform="translate(612, 8)">
+    <rect width="282" height="194" rx="10" fill="url(#card-bg)" stroke="#242E42" stroke-width="1" />
+    <rect x="20" y="20" width="32" height="3" rx="1.5" fill="#3FB950" />
+    <text x="20" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#F0F6FC">AI &amp; Speech</text>
+    <text x="20" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#9CA3AF">Kokoro-82M (ONNX)</text>
+    <text x="20" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#9CA3AF">Gemini Speech API</text>
+    <text x="20" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#9CA3AF">AI-Assisted Workflows</text>
+    <text x="20" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#9CA3AF">Offline-First Inference</text>
+    <text x="20" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6E7681">Local TTS and practical AI tooling</text>
+  </g>
+
+  <!-- Card 4: Web & Tooling -->
+  <g transform="translate(918, 8)">
+    <rect width="282" height="194" rx="10" fill="url(#card-bg)" stroke="#242E42" stroke-width="1" />
+    <rect x="20" y="20" width="32" height="3" rx="1.5" fill="#D29922" />
+    <text x="20" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#F0F6FC">Web &amp; Tooling</text>
+    <text x="20" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#9CA3AF">HTML · CSS · JavaScript</text>
+    <text x="20" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#9CA3AF">Git · GitHub Actions</text>
+    <text x="20" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#9CA3AF">PowerShell · Batch</text>
+    <text x="20" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#9CA3AF">Browser Extensions</text>
+    <text x="20" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6E7681">Connectors, CI, and packaging</text>
+  </g>
+</svg>

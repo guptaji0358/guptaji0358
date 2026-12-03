@@ -1,0 +1,36 @@
+name: Profile Validation & Preview
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "README.md"
+      - "assets/**"
+      - "scripts/**"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validate SVGs and README asset references
+        run: python scripts/update_profile.py --check
+
+      - name: Upload profile preview artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: profile-preview
+          path: |
+            README.md
+            assets/*.svg
+          retention-days: 7
