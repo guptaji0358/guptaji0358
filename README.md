@@ -1,5 +1,11 @@
 <div align="center">
   <img src="assets/profile-banner.svg" alt="Robin Gupta — Independent Developer and BCA Student" width="100%" />
+  <br />
+  <a href="#about">About</a> ·
+  <a href="#featured-projects">Featured Projects</a> ·
+  <a href="#pull-requests--activity">Activity &amp; PRs</a> ·
+  <a href="#technology-stack">Stack</a> ·
+  <a href="#connect">Connect</a>
 </div>
 
 <br />
@@ -10,15 +16,85 @@ I am **Robin Gupta**, an independent developer and **BCA (Bachelor of Computer A
 
 I enjoy working close to the system with **C++17 / Qt 6** for GPU-rendered desktop interfaces and **Python** for utilities, automation, and offline-first AI workflows.
 
+- **Currently building:** Native Windows desktop software, [RobinLab](https://robinlab.pages.dev), and local-first Python tooling.
+- **Core interests:** Native desktop engineering (Qt 6, Win32, DirectComposition), developer utilities, and offline-first AI.
+
 <div align="center">
   <img src="assets/section-divider.svg" alt="" width="100%" />
 </div>
 
-## Currently Working On
+## Featured Projects
 
-- **Desktop Software & System Utilities** — Refining native Windows applications built with C++17, Qt 6, Win32, and DirectComposition.
-- **RobinLab** — Developing and documenting my personal software projects and experiments at [robinlab.pages.dev](https://robinlab.pages.dev).
-- **AI-Assisted Development** — Exploring practical local inference and speech/text tooling in Python.
+Curated selection of public repositories ordered by maturity, architecture, and active development:
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/guptaji0358/Motiva">
+        <img src="assets/project-cards/motiva.svg" alt="Motiva — Native Windows live-wallpaper engine" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/guptaji0358/Dockly">
+        <img src="assets/project-cards/dockly.svg" alt="Dockly — GPU-rendered Windows launcher and shortcut hub" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/guptaji0358/Code-Lens">
+        <img src="assets/project-cards/code-lens.svg" alt="Code-Lens — Precision line and symbol search" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/guptaji0358/Pixelbridge">
+        <img src="assets/project-cards/pixelbridge.svg" alt="Pixelbridge — Offline Windows QR desktop app and CLI" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/guptaji0358/RESORA">
+        <img src="assets/project-cards/resora.svg" alt="RESORA — Read-only Windows image resolution analyzer" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/guptaji0358/Voicely">
+        <img src="assets/project-cards/voicely.svg" alt="Voicely — Offline-first speech engine" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary>Additional repositories &amp; project directory</summary>
+  <br />
+  <ul>
+    <li><strong><a href="https://github.com/guptaji0358/RobinLab">RobinLab</a></strong> (<code>Python</code>) — Personal project hub and showcase site at <a href="https://robinlab.pages.dev">robinlab.pages.dev</a>.</li>
+    <li><strong><a href="https://github.com/guptaji0358/TaskNest">TaskNest</a></strong> (<code>C++</code>) — Task management utility.</li>
+  </ul>
+</details>
+
+<div align="center">
+  <img src="assets/section-divider.svg" alt="" width="100%" />
+</div>
+
+## Pull Requests &amp; Activity
+
+<div align="center">
+  <img src="assets/activity/activity-summary.svg" alt="Verified GitHub Activity Summary for guptaji0358" width="100%" />
+</div>
+
+<br />
+
+Recent merged/closed pull requests across public repositories:
+
+- **[RobinLab](https://github.com/guptaji0358/RobinLab/pulls?q=is%3Apr+is%3Aclosed)** — *Add presentation viewer controls and deck card icon buttons* · *Website-wide button icons, live deck previews, AI skills, Motiva v2, and engine3d*
+- **[Dockly](https://github.com/guptaji0358/Dockly/pulls?q=is%3Apr+is%3Aclosed)** — *Interactive companion site, features/connectors grids, and agent hub* · *Health and security audit fixes* · *Add optional Rust native layer and fix build and autostart bugs*
+- **[Motiva](https://github.com/guptaji0358/Motiva/pulls?q=is%3Apr+is%3Aclosed)** — *Fix web media, deploy and installer issues; remove dead code* · *Add opt-in signed performance tuning, safety fixes, and scripts/ layout*
+- **[RESORA](https://github.com/guptaji0358/RESORA/pulls?q=is%3Apr+is%3Aclosed)** — *Group GUI tests into subfolders; move build output under out/*
+
+<sub>Full activity and contribution graph are available on <a href="https://github.com/guptaji0358">github.com/guptaji0358</a>.</sub>
 
 <div align="center">
   <img src="assets/section-divider.svg" alt="" width="100%" />
@@ -29,50 +105,6 @@ I enjoy working close to the system with **C++17 / Qt 6** for GPU-rendered deskt
 <div align="center">
   <img src="assets/technology-stack.svg" alt="Technology Stack: Systems and Desktop (C++17, Qt 6, Win32, DirectComposition, CMake, GLSL), Python and Applications (Python 3.9+, PySide6, Tkinter, Pillow, SQLite), AI and Speech (Kokoro-82M ONNX, Gemini Speech API), Web and Tooling (HTML, CSS, JavaScript, Git, GitHub Actions)" width="100%" />
 </div>
-
-<div align="center">
-  <img src="assets/section-divider.svg" alt="" width="100%" />
-</div>
-
-## Featured Projects
-
-Selected repositories based on maturity, architecture, and active development:
-
-| Project | Stack | Overview |
-| :--- | :--- | :--- |
-| **[Motiva](https://github.com/guptaji0358/Motiva)** | `C++` · `Qt 6` · `Win32` · `DirectComposition` | Native Windows live-wallpaper engine (`v2.0.0`) that renders video, GIF, and image slideshows behind desktop icons using a GPU-drawn UI—no Electron or fake fullscreen windows. [Project page](https://robinlab.pages.dev/projects/Motiva/) |
-| **[Dockly](https://github.com/guptaji0358/Dockly)** | `C++17` · `Qt Quick / QML` · `GLSL` · `SQLite` | GPU-rendered Windows launcher and shortcut hub featuring honeycomb, orbit, and grid layouts, a radial ring, quick launcher, workspaces, and connectors for Chrome/Edge/Brave, GitHub, and VS Code. |
-| **[Code-Lens](https://github.com/guptaji0358/Code-Lens)** | `Python 3.9+` · `PySide6` | Precision line and symbol search for text files—combining a self-contained terminal tool and a glassy PySide6 desktop app that auto-reloads files from disk on every search. |
-| **[Pixelbridge](https://github.com/guptaji0358/Pixelbridge)** | `C++` · `Qt` · `CLI` | Offline Windows desktop application and CLI (`qrs_cli.exe`) for scanning, batch-processing, and generating QR codes with live preview and Explorer integration. |
-| **[RESORA](https://github.com/guptaji0358/RESORA)** | `Python 3.11+` · `Tkinter` · `Pillow` | Read-only Windows image resolution analyzer that inspects image headers without decoding pixels, classifies resolutions with EXIF orientation, and exports CSV/TXT reports. |
-| **[Voicely](https://github.com/guptaji0358/Voicely)** | `Python` · `Kokoro-82M` · `ONNX` | Offline-first speech engine (`speech_engine/`) supporting local Kokoro-82M synthesis and opt-in Gemini speech generation with configurable voice profiles. |
-
-<div align="center">
-  <img src="assets/section-divider.svg" alt="" width="100%" />
-</div>
-
-## Development Interests
-
-- **Native Desktop Engineering** — Designing responsive, low-overhead Windows applications with Qt 6, Win32 APIs, and hardware-accelerated rendering.
-- **Developer Tooling** — Building fast, focused utilities that solve everyday workflow friction (search, launching, batch processing).
-- **Offline-First AI** — Integrating local models (such as ONNX-based speech synthesis) alongside optional cloud APIs with clear privacy boundaries.
-
-<div align="center">
-  <img src="assets/section-divider.svg" alt="" width="100%" />
-</div>
-
-## GitHub Activity
-
-<div align="center">
-  <a href="https://github.com/guptaji0358">
-    <img src="https://github-readme-stats.vercel.app/api?username=guptaji0358&show_icons=true&theme=github_dark&bg_color=0D1117&border_color=242E42&title_color=58A6FF&icon_color=58A6FF&text_color=9CA3AF&hide_border=false" alt="Robin Gupta's GitHub Stats" height="165" />
-  </a>
-  <a href="https://github.com/guptaji0358">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=guptaji0358&layout=compact&theme=github_dark&bg_color=0D1117&border_color=242E42&title_color=58A6FF&text_color=9CA3AF&hide_border=false" alt="Robin Gupta's Top Languages" height="165" />
-  </a>
-</div>
-
-<sub>If external stats widgets are temporarily unavailable, full repository and contribution history is available on <a href="https://github.com/guptaji0358?tab=repositories">GitHub</a>.</sub>
 
 <div align="center">
   <img src="assets/section-divider.svg" alt="" width="100%" />
