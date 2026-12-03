@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1680" viewBox="0 0 1200 1680" role="img" aria-label="Full-Page Mockup — Borderless Immersive Developer Profile">
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090D14"/>
+      <stop offset="50%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#090D14"/>
+    </linearGradient>
+    <radialGradient id="glow-hero" cx="72%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#3FB950" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#090D14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-motiva" cx="15%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-dockly" cx="85%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#3FB950" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Full-bleed borderless canvas -->
+  <rect width="1200" height="1680" fill="url(#canvas)"/>
+
+  <!-- 1. CINEMATIC HERO (0 - 420) -->
+  <rect width="1200" height="420" fill="url(#glow-hero)"/>
+  <!-- Perspective 3D floor lines -->
+  <g stroke="#1E293B" stroke-width="1" opacity="0.45">
+    <line x1="600" y1="260" x2="0" y2="420"/>
+    <line x1="600" y1="260" x2="240" y2="420"/>
+    <line x1="600" y1="260" x2="480" y2="420"/>
+    <line x1="600" y1="260" x2="720" y2="420"/>
+    <line x1="600" y1="260" x2="960" y2="420"/>
+    <line x1="600" y1="260" x2="1200" y2="420"/>
+    <line x1="120" y1="340" x2="1080" y2="340"/>
+    <line x1="40" y1="380" x2="1160" y2="380"/>
+  </g>
+  <text x="80" y="110" fill="#58A6FF" font-family="Consolas, monospace" font-size="13" letter-spacing="3">INDEPENDENT DEVELOPER · BCA STUDENT</text>
+  <text x="80" y="185" fill="#F0F6FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-1.5">Robin Gupta</text>
+  <text x="80" y="232" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20">Native Windows software in C++17 / Qt 6 and offline-first AI tooling in Python.</text>
+
+  <!-- 2. BORDERLESS PROJECT SHOWCASE (440 - 1160) -->
+  <!-- Motiva (Left-aligned) -->
+  <rect x="0" y="440" width="1200" height="170" fill="url(#glow-motiva)"/>
+  <text x="80" y="495" fill="#58A6FF" font-family="Consolas, monospace" font-size="12" letter-spacing="2">01 · DESKTOP ENGINE</text>
+  <text x="80" y="538" fill="#F0F6FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="34" font-weight="700">Motiva</text>
+  <text x="80" y="572" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16">Native Windows live-wallpaper engine (v2.0.0) rendering video, GIF, and slideshows via DirectComposition.</text>
+
+  <!-- Dockly (Right-aligned) -->
+  <rect x="0" y="620" width="1200" height="170" fill="url(#glow-dockly)"/>
+  <text x="1120" y="675" text-anchor="end" fill="#3FB950" font-family="Consolas, monospace" font-size="12" letter-spacing="2">02 · DESKTOP LAUNCHER</text>
+  <text x="1120" y="718" text-anchor="end" fill="#F0F6FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="34" font-weight="700">Dockly</text>
+  <text x="1120" y="752" text-anchor="end" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16">GPU-rendered Windows launcher and shortcut hub with honeycomb, orbit, and grid layouts.</text>
+
+  <!-- Code-Lens / Pixelbridge / RESORA / Voicely -->
+  <text x="80" y="845" fill="#D2A8FF" font-family="Consolas, monospace" font-size="12" letter-spacing="2">03 · DEVELOPER TOOL</text>
+  <text x="80" y="885" fill="#F0F6FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" font-weight="700">Code-Lens</text>
+  <text x="80" y="916" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15">Precision line and symbol search combining a CLI tool and a glassy PySide6 desktop app.</text>
+
+  <text x="1120" y="975" text-anchor="end" fill="#79C0FF" font-family="Consolas, monospace" font-size="12" letter-spacing="2">04 · UTILITY &amp; CLI</text>
+  <text x="1120" y="1015" text-anchor="end" fill="#F0F6FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" font-weight="700">Pixelbridge</text>
+  <text x="1120" y="1046" text-anchor="end" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15">Offline Windows QR desktop application and CLI (qrs_cli.exe).</text>
+
+  <!-- 3. EDITORIAL TIMELINE (1120 - 1440) -->
+  <line x1="100" y1="1140" x2="100" y2="1380" stroke="#242E42" stroke-width="2"/>
+  <circle cx="100" cy="1160" r="5" fill="#58A6FF"/>
+  <text x="130" y="1165" fill="#F0F6FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="600">46 Public Repositories · 29 Public Pull Requests</text>
+  <circle cx="100" cy="1220" r="4" fill="#3FB950"/>
+  <text x="130" y="1225" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15">RobinLab — Presentation viewer controls &amp; deck card icon buttons</text>
+  <circle cx="100" cy="1275" r="4" fill="#3FB950"/>
+  <text x="130" y="1280" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15">Dockly — Interactive companion site, audit fixes &amp; Rust native layer</text>
+  <circle cx="100" cy="1330" r="4" fill="#3FB950"/>
+  <text x="130" y="1335" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15">Motiva — Web media, installer fixes &amp; opt-in signed performance tuning</text>
+
+  <!-- 4. UNBOXED TECH & FOOTER (1440 - 1680) -->
+  <text x="600" y="1480" text-anchor="middle" fill="#6E7681" font-family="Consolas, monospace" font-size="13" letter-spacing="3">C++ · PYTHON · QT · WINDOWS · GIT · GITHUB · JS · HTML5 · MYSQL · VSCODE · BLENDER · ONNX</text>
+  <text x="600" y="1590" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">robinlab.pages.dev · github.com/guptaji0358 · @RobinGupta0358</text>
+</svg>

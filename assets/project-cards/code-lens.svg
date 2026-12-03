@@ -1,23 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="164" viewBox="0 0 580 164" role="img" aria-label="Code-Lens — DEVELOPER TOOL">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="148" viewBox="0 0 1200 148" role="img" aria-label="Code-Lens — DEVELOPER TOOL">
   <defs>
-    <linearGradient id="bg-code-lens" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="100%" stop-color="#131A24"/>
-    </linearGradient>
+    <radialGradient id="g-code-lens" cx="18%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#D2A8FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="579" height="163" rx="12" fill="url(#bg-code-lens)" stroke="#242E42"/>
-  <rect x="0.5" y="20" width="3.5" height="28" rx="1.5" fill="#D2A8FF"/>
-  <circle cx="28" cy="30" r="3.5" fill="#D2A8FF">
-    <animate attributeName="opacity" values="1;0.35;1" dur="3.5s" repeatCount="indefinite"/>
-  </circle>
-  <text x="40" y="34" fill="#D2A8FF" font-family="Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2">DEVELOPER TOOL</text>
-  <g transform="translate(492, 22) scale(0.72)"><path d="M11.914 0C5.82 0 6.2 2.656 6.2 2.656l.007 2.752h5.814v.826H3.9S0 5.789 0 11.969c0 6.18 3.403 5.96 3.403 5.96h2.03v-2.867s-.109-3.42 3.35-3.42h5.766s3.24.052 3.24-3.148V3.202S18.28 0 11.913 0zM8.708 1.85a1.044 1.044 0 1 1 0 2.088 1.044 1.044 0 0 1 0-2.088zm3.378 22.15c6.094 0 5.714-2.656 5.714-2.656l-.007-2.752h-5.814v-.826h8.12s3.9.445 3.9-5.735c0-6.18-3.403-5.96-3.403-5.96h-2.03v2.867s.109 3.42-3.35 3.42H9.452s-3.24-.052-3.24 3.148v5.292S5.72 24 12.087 24zm3.206-1.85a1.044 1.044 0 1 1 0-2.088 1.044 1.044 0 0 1 0 2.088z" fill="#3776AB"/></g>
-  <g transform="translate(516, 22) scale(0.72)"><path d="M2.628 2.976h18.744L24 5.604v12.792l-2.628 2.628H2.628L0 18.396V5.604zm10.22 13.757c.887 0 1.622-.298 2.205-.893l.904.904 1.246-1.246-.89-.89c.45-.685.675-1.503.675-2.454 0-1.36-.42-2.463-1.26-3.31-.84-.846-1.91-1.27-3.21-1.27-1.31 0-2.385.424-3.225 1.27-.84.847-1.26 1.95-1.26 3.31 0 1.35.42 2.45 1.26 3.297.84.847 1.915 1.27 3.225 1.27zm0-1.73c-.76 0-1.36-.255-1.8-.765-.44-.51-.66-1.205-.66-2.084 0-.89.22-1.59.66-2.1.44-.51 1.04-.765 1.8-.765.75 0 1.345.255 1.785.765.44.51.66 1.21.66 2.1 0 .88-.22 1.574-.66 2.084-.44.51-1.035.765-1.785.765z" fill="#41CD52"/></g>
-  <g transform="translate(540, 22) scale(0.72)"><path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187" fill="#F05032"/></g>
-  <text x="24" y="64" fill="#F0F6FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="21" font-weight="700">Code-Lens</text>
-  <text x="24" y="92" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13">Precision line and symbol search combining a</text>
-  <text x="24" y="112" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13">self-contained CLI tool and a glassy PySide6 desktop</text>
-  <line x1="24" y1="128" x2="556" y2="128" stroke="#1F2937" stroke-width="1"/>
-  <text x="24" y="148" fill="#C9D1D9" font-family="Consolas, monospace" font-size="11.5">Python · PySide6 · CLI</text>
-  <text x="556" y="148" text-anchor="end" fill="#6E7681" font-family="Consolas, monospace" font-size="11">guptaji0358/Code-Lens</text>
+  <rect width="1200" height="148" fill="#0D1117"/>
+  <rect width="1200" height="148" fill="url(#g-code-lens)"/>
+  <text x="64" y="38" text-anchor="start" fill="#D2A8FF" font-family="Consolas, monospace" font-size="11.5" letter-spacing="2">03 · DEVELOPER TOOL</text>
+  <text x="64" y="76" text-anchor="start" fill="#F0F6FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="32" font-weight="800">Code-Lens</text>
+  <text x="64" y="100" text-anchor="start" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.5">Precision line and symbol search combining a self-contained CLI tool and a glassy PySide6 desktop app.</text>
+  <g transform="translate(64, 110) scale(0.75)"><path d="M11.914 0C5.82 0 6.2 2.656 6.2 2.656l.007 2.752h5.814v.826H3.9S0 5.789 0 11.969c0 6.18 3.403 5.96 3.403 5.96h2.03v-2.867s-.109-3.42 3.35-3.42h5.766s3.24.052 3.24-3.148V3.202S18.28 0 11.913 0zM8.708 1.85a1.044 1.044 0 1 1 0 2.088 1.044 1.044 0 0 1 0-2.088zm3.378 22.15c6.094 0 5.714-2.656 5.714-2.656l-.007-2.752h-5.814v-.826h8.12s3.9.445 3.9-5.735c0-6.18-3.403-5.96-3.403-5.96h-2.03v2.867s.109 3.42-3.35 3.42H9.452s-3.24-.052-3.24 3.148v5.292S5.72 24 12.087 24zm3.206-1.85a1.044 1.044 0 1 1 0-2.088 1.044 1.044 0 0 1 0 2.088z" fill="#3776AB"/></g>
+  <g transform="translate(92, 110) scale(0.75)"><path d="M2.628 2.976h18.744L24 5.604v12.792l-2.628 2.628H2.628L0 18.396V5.604zm10.22 13.757c.887 0 1.622-.298 2.205-.893l.904.904 1.246-1.246-.89-.89c.45-.685.675-1.503.675-2.454 0-1.36-.42-2.463-1.26-3.31-.84-.846-1.91-1.27-3.21-1.27-1.31 0-2.385.424-3.225 1.27-.84.847-1.26 1.95-1.26 3.31 0 1.35.42 2.45 1.26 3.297.84.847 1.915 1.27 3.225 1.27zm0-1.73c-.76 0-1.36-.255-1.8-.765-.44-.51-.66-1.205-.66-2.084 0-.89.22-1.59.66-2.1.44-.51 1.04-.765 1.8-.765.75 0 1.345.255 1.785.765.44.51.66 1.21.66 2.1 0 .88-.22 1.574-.66 2.084-.44.51-1.035.765-1.785.765z" fill="#41CD52"/></g>
+  <g transform="translate(120, 110) scale(0.75)"><path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187" fill="#F05032"/></g>
 </svg>

@@ -1,25 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="220" viewBox="0 0 580 220" role="img" aria-label="Verified GitHub Activity and Pull Requests">
-  <rect x="0.5" y="0.5" width="579" height="219" rx="12" fill="#0D1117" stroke="#242E42"/>
-  <circle cx="28" cy="28" r="4" fill="#3FB950">
-    <animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-label="Editorial Activity and Pull Request Timeline">
+  <rect width="1200" height="210" fill="#0D1117"/>
+  <line x1="80" y1="24" x2="80" y2="186" stroke="#1F2937" stroke-width="2"/>
+  <circle cx="80" cy="36" r="5" fill="#58A6FF">
+    <animate attributeName="opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
   </circle>
-  <text x="42" y="32" fill="#3FB950" font-family="Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2">VERIFIED ACTIVITY &amp; PULL REQUESTS</text>
-  <line x1="24" y1="44" x2="556" y2="44" stroke="#1F2937" stroke-width="1"/>
+  <text x="108" y="41" fill="#F0F6FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="700">46 Public Repositories · 29 Public Pull Requests</text>
 
-  <rect x="24" y="56" width="164" height="58" rx="8" fill="#161B22" stroke="#242E42"/>
-  <text x="40" y="84" fill="#F0F6FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="22" font-weight="700">46</text>
-  <text x="40" y="102" fill="#8B949E" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">Public Repositories</text>
+  <circle cx="80" cy="84" r="4" fill="#3FB950"/>
+  <text x="108" y="89" fill="#C9D1D9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.5"><tspan fill="#3FB950" font-weight="600">RobinLab</tspan> — Presentation viewer controls, deck card buttons &amp; AI skills</text>
 
-  <rect x="200" y="56" width="164" height="58" rx="8" fill="#161B22" stroke="#242E42"/>
-  <text x="216" y="84" fill="#3FB950" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="22" font-weight="700">29</text>
-  <text x="216" y="102" fill="#8B949E" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">Public Pull Requests</text>
+  <circle cx="80" cy="126" r="4" fill="#3FB950"/>
+  <text x="108" y="131" fill="#C9D1D9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.5"><tspan fill="#3FB950" font-weight="600">Dockly</tspan> — Interactive companion site, audit fixes &amp; Rust native layer</text>
 
-  <rect x="376" y="56" width="180" height="58" rx="8" fill="#161B22" stroke="#242E42"/>
-  <text x="392" y="84" fill="#D2A8FF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="700">C++ · Python</text>
-  <text x="392" y="102" fill="#8B949E" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">Primary Languages</text>
-
-  <text x="24" y="138" fill="#8B949E" font-family="Consolas, monospace" font-size="11">RECENT MERGED / CLOSED PRS</text>
-  <text x="24" y="160" fill="#C9D1D9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12">• RobinLab — Presentation viewer controls &amp; deck card buttons</text>
-  <text x="24" y="180" fill="#C9D1D9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12">• Dockly — Interactive companion site, audit fixes &amp; Rust layer</text>
-  <text x="24" y="200" fill="#C9D1D9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12">• Motiva — Web media, installer fixes &amp; signed perf tuning</text>
+  <circle cx="80" cy="168" r="4" fill="#3FB950"/>
+  <text x="108" y="173" fill="#C9D1D9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.5"><tspan fill="#3FB950" font-weight="600">Motiva</tspan> — Web media, installer fixes &amp; opt-in signed performance tuning</text>
 </svg>
