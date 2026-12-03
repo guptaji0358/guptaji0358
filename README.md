@@ -54,16 +54,6 @@
 </table>
 
 <div align="center">
-  <details>
-    <summary>More repositories &amp; recent pull requests</summary>
-    <br />
-    <a href="https://github.com/guptaji0358/RobinLab"><strong>RobinLab</strong></a> (Python · <a href="https://robinlab.pages.dev">robinlab.pages.dev</a>) ·
-    <a href="https://github.com/guptaji0358/TaskNest"><strong>TaskNest</strong></a> (C++) ·
-    <a href="https://github.com/guptaji0358/Motiva/pulls?q=is%3Apr+is%3Aclosed">Motiva PRs</a> ·
-    <a href="https://github.com/guptaji0358/Dockly/pulls?q=is%3Apr+is%3Aclosed">Dockly PRs</a> ·
-    <a href="https://github.com/guptaji0358/RESORA/pulls?q=is%3Apr+is%3Aclosed">RESORA PRs</a>
-  </details>
-  <br />
   <sub>
     <a href="https://robinlab.pages.dev">robinlab.pages.dev</a> ·
     <a href="https://github.com/guptaji0358">GitHub</a> ·
