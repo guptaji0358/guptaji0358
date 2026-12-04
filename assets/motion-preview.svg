@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-label="Robin Gupta — Coordinated Motion-Design Preview">
+  <defs>
+    <!-- Base borderless canvas -->
+    <linearGradient id="canvas-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090D14"/>
+      <stop offset="55%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+
+    <!-- Animated volumetric hero light -->
+    <radialGradient id="volumetric-hero" cx="74%" cy="24%" r="44%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.22">
+        <animate attributeName="stop-opacity" values="0.16;0.26;0.16" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+      </stop>
+      <stop offset="50%" stop-color="#3FB950" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Animated typography metallic-azure gradient -->
+    <linearGradient id="title-shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F0F6FC"/>
+      <stop offset="40%" stop-color="#F0F6FC"/>
+      <stop offset="52%" stop-color="#79C0FF"/>
+      <stop offset="64%" stop-color="#F0F6FC"/>
+      <stop offset="100%" stop-color="#F0F6FC"/>
+      <animate attributeName="x1" values="-80%;120%" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1"/>
+      <animate attributeName="x2" values="20%;220%" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1"/>
+    </linearGradient>
+
+    <!-- Metallic 3D ring gradient -->
+    <linearGradient id="metallic-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6EDF3" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#58A6FF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#1F2937" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <linearGradient id="metallic-core" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#79C0FF" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <!-- Horizon & section transition fade -->
+    <linearGradient id="horizon-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Project radial accents -->
+    <radialGradient id="g-motiva" cx="18%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g-dockly" cx="82%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#3FB950" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Full-bleed borderless background -->
+  <rect width="1200" height="760" fill="url(#canvas-bg)"/>
+  <rect width="1200" height="420" fill="url(#volumetric-hero)"/>
+
+  <!-- ================= 1. HERO & BACKGROUND MOTION ================= -->
+  <!-- 3D Perspective Floor Grid -->
+  <g stroke="#1E293B" stroke-width="1" opacity="0.55">
+    <line x1="600" y1="225" x2="-120" y2="390"/>
+    <line x1="600" y1="225" x2="160" y2="390"/>
+    <line x1="600" y1="225" x2="410" y2="390"/>
+    <line x1="600" y1="225" x2="600" y2="390"/>
+    <line x1="600" y1="225" x2="790" y2="390"/>
+    <line x1="600" y1="225" x2="1040" y2="390"/>
+    <line x1="600" y1="225" x2="1320" y2="390"/>
+    <!-- Animated perspective depth bars -->
+    <line x1="220" y1="275" x2="980" y2="275" opacity="0.35">
+      <animate attributeName="y1" values="260;310;260" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+      <animate attributeName="y2" values="260;310;260" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+    </line>
+    <line x1="100" y1="335" x2="1100" y2="335" opacity="0.5">
+      <animate attributeName="y1" values="320;360;320" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+      <animate attributeName="y2" values="320;360;320" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+    </line>
+  </g>
+
+  <!-- Flowing Data Streams -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 520 340 C 660 280, 780 220, 960 175" stroke="#58A6FF" stroke-width="1.2" stroke-dasharray="14 260" opacity="0.55">
+      <animate attributeName="stroke-dashoffset" values="274;0" dur="6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 480 370 C 680 320, 860 250, 1080 140" stroke="#3FB950" stroke-width="1" stroke-dasharray="10 290" opacity="0.45">
+      <animate attributeName="stroke-dashoffset" values="300;0" dur="8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Subtle Technical Reticles -->
+  <g stroke="#30363D" stroke-width="1" fill="none" opacity="0.65">
+    <path d="M 64 56 L 76 56 M 64 56 L 64 68"/>
+    <path d="M 1136 56 L 1124 56 M 1136 56 L 1136 68"/>
+    <text x="1116" y="64" text-anchor="end" fill="#6E7681" font-family="Consolas, monospace" font-size="10" letter-spacing="1.5" stroke="none">MOTION.SYS // PREVIEW.01</text>
+  </g>
+
+  <!-- ================= 2. 3D GEOMETRIC & METALLIC ELEMENT ================= -->
+  <g transform="translate(955, 168)">
+    <!-- Outer orbital ring (slow 3D tilt) -->
+    <g>
+      <ellipse cx="0" cy="0" rx="86" ry="28" fill="none" stroke="url(#metallic-ring)" stroke-width="1.4" transform="rotate(-18)"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="24s" repeatCount="indefinite"/>
+    </g>
+    <!-- Inner counter-rotating ring -->
+    <g>
+      <ellipse cx="0" cy="0" rx="58" ry="20" fill="none" stroke="#3FB950" stroke-width="1" stroke-opacity="0.55" transform="rotate(32)"/>
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="18s" repeatCount="indefinite"/>
+    </g>
+    <!-- 3D Wireframe Octahedron Core -->
+    <g stroke="#79C0FF" stroke-width="1.1" fill="url(#metallic-core)">
+      <polygon points="0,-42 32,0 0,42 -32,0"/>
+      <line x1="0" y1="-42" x2="0" y2="42" stroke-opacity="0.5"/>
+      <line x1="-32" y1="0" x2="32" y2="0" stroke-opacity="0.5"/>
+      <animateTransform attributeName="transform" type="translate" values="0,-4;0,4;0,-4" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+    </g>
+  </g>
+
+  <!-- Coordinated Depth Particle Field -->
+  <g>
+    <circle cx="840" cy="105" r="2.2" fill="#58A6FF">
+      <animate attributeName="cy" values="105;92;105" dur="5.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+      <animate attributeName="opacity" values="0.25;0.85;0.25" dur="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1055" cy="115" r="2.6" fill="#D2A8FF">
+      <animate attributeName="cy" values="115;128;115" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+      <animate attributeName="opacity" values="0.2;0.75;0.2" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="890" cy="235" r="1.8" fill="#3FB950">
+      <animate attributeName="cy" values="235;222;235" dur="6.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="6.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1090" cy="245" r="1.5" fill="#79C0FF">
+      <animate attributeName="cy" values="245;234;245" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+      <animate attributeName="opacity" values="0.15;0.65;0.15" dur="9s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- ================= 3. TYPOGRAPHY ANIMATION ================= -->
+  <text x="64" y="106" fill="#58A6FF" font-family="Consolas, monospace" font-size="13" letter-spacing="3">
+    INDEPENDENT DEVELOPER · BCA STUDENT
+    <animate attributeName="opacity" values="0.75;1;0.75" dur="8s" repeatCount="indefinite"/>
+  </text>
+  <text x="64" y="180" fill="url(#title-shimmer)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="-1.5">
+    Robin Gupta
+  </text>
+  <text x="64" y="226" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="19">
+    Building native Windows software in C++17 / Qt 6 and offline-first AI tooling in Python.
+  </text>
+
+  <!-- Section Transition Horizon -->
+  <rect x="64" y="388" width="1072" height="1.5" fill="url(#horizon-fade)">
+    <animate attributeName="opacity" values="0.35;0.9;0.35" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- ================= 4. PROJECT VISUALS PREVIEW ================= -->
+  <!-- Project 01: Motiva (Left-aligned borderless band) -->
+  <g transform="translate(0, 405)">
+    <rect width="1200" height="155" fill="url(#g-motiva)"/>
+    <!-- Animated Project Symbol: Layered DirectComposition planes -->
+    <g transform="translate(1060, 78)">
+      <rect x="-28" y="-22" width="44" height="30" rx="3" fill="none" stroke="#58A6FF" stroke-width="1.2" opacity="0.45">
+        <animate attributeName="y" values="-22;-26;-22" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+      </rect>
+      <rect x="-18" y="-12" width="44" height="30" rx="3" fill="#0D1117" fill-opacity="0.7" stroke="#79C0FF" stroke-width="1.4" opacity="0.85">
+        <animate attributeName="y" values="-12;-9;-12" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+      </rect>
+    </g>
+    <text x="64" y="42" fill="#58A6FF" font-family="Consolas, monospace" font-size="11.5" letter-spacing="2">01 · DESKTOP ENGINE</text>
+    <text x="64" y="80" fill="#F0F6FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="32" font-weight="800">Motiva</text>
+    <text x="64" y="106" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.5">Native Windows live-wallpaper engine (v2.0.0) rendering video, GIF, and slideshows behind desktop icons via DirectComposition.</text>
+    <!-- Genuine Simple Icons: C++, Qt, Windows -->
+    <g transform="translate(64, 120) scale(0.75)"><path d="M22.394 6c-.167-.29-.398-.543-.652-.69L12.926.22c-.509-.294-1.34-.294-1.848 0L2.26 5.31c-.508.293-.923 1.013-.923 1.6v10.18c0 .294.104.62.271.91.167.29.398.543.652.69l8.816 5.09c.508.293 1.34.293 1.848 0l8.816-5.09c.254-.147.485-.4.652-.69.167-.29.27-.616.27-.91V6.91c.003-.294-.1-.62-.268-.91zM12 19.11c-3.92 0-7.109-3.19-7.109-7.11 0-3.92 3.19-7.11 7.11-7.11a7.133 7.133 0 0 1 6.156 3.553l-3.076 1.78a3.567 3.567 0 0 0-3.08-1.78A3.56 3.56 0 0 0 8.444 12 3.56 3.56 0 0 0 12 15.555a3.57 3.57 0 0 0 3.08-1.778l3.078 1.78A7.135 7.135 0 0 1 12 19.11zm7.11-6.715h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79zm2.962 0h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79z" fill="#00599C"/></g>
+    <g transform="translate(92, 120) scale(0.75)"><path d="M2.628 2.976h18.744L24 5.604v12.792l-2.628 2.628H2.628L0 18.396V5.604zm10.22 13.757c.887 0 1.622-.298 2.205-.893l.904.904 1.246-1.246-.89-.89c.45-.685.675-1.503.675-2.454 0-1.36-.42-2.463-1.26-3.31-.84-.846-1.91-1.27-3.21-1.27-1.31 0-2.385.424-3.225 1.27-.84.847-1.26 1.95-1.26 3.31 0 1.35.42 2.45 1.26 3.297.84.847 1.915 1.27 3.225 1.27zm0-1.73c-.76 0-1.36-.255-1.8-.765-.44-.51-.66-1.205-.66-2.084 0-.89.22-1.59.66-2.1.44-.51 1.04-.765 1.8-.765.75 0 1.345.255 1.785.765.44.51.66 1.21.66 2.1 0 .88-.22 1.574-.66 2.084-.44.51-1.035.765-1.785.765z" fill="#41CD52"/></g>
+    <g transform="translate(120, 120) scale(0.75)"><path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801" fill="#0078D6"/></g>
+  </g>
+
+  <!-- Project 02: Dockly (Right-aligned borderless band) -->
+  <g transform="translate(0, 575)">
+    <rect width="1200" height="155" fill="url(#g-dockly)"/>
+    <!-- Animated Project Symbol: Orbital launcher nodes -->
+    <g transform="translate(120, 78)">
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#3FB950" stroke-width="1" stroke-opacity="0.4"/>
+      <circle cx="0" cy="0" r="5" fill="#3FB950" opacity="0.85"/>
+      <g>
+        <circle cx="24" cy="0" r="3" fill="#79C0FF"/>
+        <circle cx="-12" cy="20.8" r="3" fill="#3FB950"/>
+        <circle cx="-12" cy="-20.8" r="3" fill="#D2A8FF"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite"/>
+      </g>
+    </g>
+    <text x="1136" y="42" text-anchor="end" fill="#3FB950" font-family="Consolas, monospace" font-size="11.5" letter-spacing="2">02 · DESKTOP LAUNCHER</text>
+    <text x="1136" y="80" text-anchor="end" fill="#F0F6FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="32" font-weight="800">Dockly</text>
+    <text x="1136" y="106" text-anchor="end" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14.5">GPU-rendered Windows launcher and shortcut hub with honeycomb, orbit, and grid layouts plus workspace connectors.</text>
+    <g transform="translate(1062, 120) scale(0.75)"><path d="M22.394 6c-.167-.29-.398-.543-.652-.69L12.926.22c-.509-.294-1.34-.294-1.848 0L2.26 5.31c-.508.293-.923 1.013-.923 1.6v10.18c0 .294.104.62.271.91.167.29.398.543.652.69l8.816 5.09c.508.293 1.34.293 1.848 0l8.816-5.09c.254-.147.485-.4.652-.69.167-.29.27-.616.27-.91V6.91c.003-.294-.1-.62-.268-.91zM12 19.11c-3.92 0-7.109-3.19-7.109-7.11 0-3.92 3.19-7.11 7.11-7.11a7.133 7.133 0 0 1 6.156 3.553l-3.076 1.78a3.567 3.567 0 0 0-3.08-1.78A3.56 3.56 0 0 0 8.444 12 3.56 3.56 0 0 0 12 15.555a3.57 3.57 0 0 0 3.08-1.778l3.078 1.78A7.135 7.135 0 0 1 12 19.11zm7.11-6.715h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79zm2.962 0h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79z" fill="#00599C"/></g>
+    <g transform="translate(1090, 120) scale(0.75)"><path d="M2.628 2.976h18.744L24 5.604v12.792l-2.628 2.628H2.628L0 18.396V5.604zm10.22 13.757c.887 0 1.622-.298 2.205-.893l.904.904 1.246-1.246-.89-.89c.45-.685.675-1.503.675-2.454 0-1.36-.42-2.463-1.26-3.31-.84-.846-1.91-1.27-3.21-1.27-1.31 0-2.385.424-3.225 1.27-.84.847-1.26 1.95-1.26 3.31 0 1.35.42 2.45 1.26 3.297.84.847 1.915 1.27 3.225 1.27zm0-1.73c-.76 0-1.36-.255-1.8-.765-.44-.51-.66-1.205-.66-2.084 0-.89.22-1.59.66-2.1.44-.51 1.04-.765 1.8-.765.75 0 1.345.255 1.785.765.44.51.66 1.21.66 2.1 0 .88-.22 1.574-.66 2.084-.44.51-1.035.765-1.785.765z" fill="#41CD52"/></g>
+    <g transform="translate(1118, 120) scale(0.75)"><path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801" fill="#0078D6"/></g>
+  </g>
+</svg>
